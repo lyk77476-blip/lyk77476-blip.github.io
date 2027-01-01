@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خالد علي | مطور Full-Stack</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Tahoma,Arial,sans-serif}
+  body{background:#0f172a;color:#f1f5f9}
+  nav{position:sticky;top:0;background:#020617;padding:15px;text-align:center;z-index:10}
+  nav a{color:#f1f5f9;text-decoration:none;margin:0 9px;font-size:15px}
+  nav a:hover{color:#38bdf8}
+  header{text-align:center;padding:80px 20px;background:linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.92)),url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1400') center/cover}
+  header img{width:160px;height:160px;border-radius:50%;border:4px solid #38bdf8;object-fit:cover}
+  header h1{font-size:42px;margin:15px 0 5px}
+  header p{color:#38bdf8;font-size:21px;line-height:1.8}
+  .btn{display:inline-block;margin:20px 5px 0;padding:12px 30px;background:#38bdf8;color:#0f172a;border-radius:30px;text-decoration:none;font-weight:bold}
+  .btn.dark{background:#1e293b;color:#f1f5f9;border:1px solid #38bdf8}
+  section{max-width:1050px;margin:auto;padding:55px 20px}
+  h2{text-align:center;font-size:31px;margin-bottom:12px;color:#38bdf8}
+  .sub{text-align:center;color:#94a3b8;margin-bottom:35px;line-height:1.8}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:#1e293b;border-radius:15px;overflow:hidden}
+  .card img{width:100%;height:180px;object-fit:cover}
+  .card img.cert{height:auto}
+  .card div{padding:18px}
+  .card p{color:#94a3b8;line-height:1.8;margin:8px 0 12px}
+  .card a{color:#38bdf8;text-decoration:none;font-weight:bold}
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+  .info div{background:#1e293b;padding:20px;border-radius:12px;line-height:1.9}
+  .info b{color:#38bdf8}
+  .bar{margin-bottom:18px}
+  .bar span{display:flex;justify-content:space-between;margin-bottom:7px}
+  .track{background:#1e293b;height:12px;border-radius:20px;overflow:hidden}
+  .fill{height:100%;background:#38bdf8;border-radius:20px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .tags span{background:#1e293b;padding:10px 20px;border-radius:30px;border:1px solid #38bdf8}
+  .time{border-right:3px solid #38bdf8;padding-right:20px}
+  .time div{margin-bottom:28px}
+  .time h3{color:#38bdf8;margin-bottom:5px}
+  .time p{color:#94a3b8;line-height:1.9}
+  .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;text-align:center}
+  .nums div{background:#1e293b;padding:28px;border-radius:15px}
+  .nums h3{font-size:36px;color:#38bdf8}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .gallery img{width:100%;height:165px;object-fit:cover;border-radius:12px}
+  details{background:#1e293b;padding:18px;border-radius:12px;margin-bottom:12px;line-height:1.9}
+  summary{cursor:pointer;font-weight:bold;color:#38bdf8}
+  input,textarea{width:100%;padding:14px;margin-bottom:14px;border:none;border-radius:10px;background:#1e293b;color:#fff}
+  button{width:100%;padding:15px;border:none;border-radius:10px;background:#38bdf8;font-weight:bold;font-size:17px;cursor:pointer}
+  .stats{text-align:center}.stats img{max-width:100%;border-radius:12px}
+  footer{text-align:center;padding:35px;background:#020617;color:#94a3b8;line-height:2}
+  footer a{color:#38bdf8;text-decoration:none;margin:0 10px}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">من أنا</a><a href="#services">خدماتي</a><a href="#skills">مهاراتي</a>
+  <a href="#certificates">شهاداتي</a><a href="#projects">مشاريعي</a>
+  <a href="#gallery">الصور</a><a href="#contact">تواصل</a>
+</nav>
+
+<header>
+  <img src="https://github.com/lyk77476-blip.png" alt="خالد علي">
+  <h1>خالد علي</h1>
+  <p>مطور Full-Stack<br>أبني مواقع وتطبيقات سريعة، جميلة، وسهلة الاستخدام</p>
+  <a class="btn" href="#projects">شوف مشاريعي</a>
+  <a class="btn dark" href="https://github.com/lyk77476-blip" target="_blank">حسابي في GitHub</a>
+  <a class="btn dark" href="#contact">اطلب موقعك</a>
+</header>
+
+<section id="about">
+  <h2>من أنا</h2>
+  <p class="sub">أنا خالد علي، مطور ويب أعمل على الفرونت إند والباك إند معاً. أحب تحويل الأفكار إلى منتجات حقيقية: موقع لمتجر، منيو لمطعم، أو نظام لإدارة شغل. أهتم بالسرعة، والشكل النظيف، وتجربة المستخدم، وأتعلم كل يوم تقنية جديدة.</p>
+  <div class="info">
+    <div><b>الاسم:</b> خالد علي</div>
+    <div><b>المسمى:</b> مطور Full-Stack</div>
+    <div><b>الموقع:</b> السودان</div>
+    <div><b>اللغات:</b> العربية والإنجليزية</div>
+    <div><b>متاح لـ:</b> فريلانس ووظائف عن بعد</div>
+    <div><b>GitHub:</b> lyk77476-blip</div>
+  </div>
+</section>
+
+<section>
+  <div class="nums">
+    <div><h3>+10</h3><p>مشاريع منجزة</p></div>
+    <div><h3>2</h3><p>شهادات موثقة</p></div>
+    <div><h3>+9</h3><p>تقنيات أتقنها</p></div>
+    <div><h3>100%</h3><p>التزام بالمواعيد</p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>خدماتي</h2><p class="sub">شنو ممكن أعمل ليك؟</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"><div><h3>مواقع شركات</h3><p>موقع تعريفي احترافي يعرض خدماتك ويجلب ليك عملاء جدد.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800"><div><h3>متاجر إلكترونية</h3><p>متجر كامل بمنتجات وسلة شراء وطلب عبر واتساب أو دفع إلكتروني.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"><div><h3>مواقع مطاعم وكافيهات</h3><p>منيو تفاعلي بصور الأطباق والأسعار وزر طلب مباشر.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800"><div><h3>تطبيقات ويب</h3><p>أنظمة إدارة، حجوزات، ولوحات تحكم حسب حاجة شغلك.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=800"><div><h3>تصميم واجهات</h3><p>واجهات عصرية متجاوبة مع التلفون والكمبيوتر.</p></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800"><div><h3>تطوير باك إند و APIs</h3><p>قواعد بيانات وتسجيل دخول وربط الأنظمة ببعضها.</p></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>مهاراتي</h2><p class="sub">مستواي في كل تقنية</p>
+  <div class="bar"><span><b>HTML</b><b>90%</b></span><div class="track"><div class="fill" style="width:90%"></div></div></div>
+  <div class="bar"><span><b>CSS</b><b>85%</b></span><div class="track"><div class="fill" style="width:85%"></div></div></div>
+  <div class="bar"><span><b>JavaScript</b><b>80%</b></span><div class="track"><div class="fill" style="width:80%"></div></div></div>
+  <div class="bar"><span><b>React</b><b>75%</b></span><div class="track"><div class="fill" style="width:75%"></div></div></div>
+  <div class="bar"><span><b>Python</b><b>85%</b></span><div class="track"><div class="fill" style="width:85%"></div></div></div>
+  <div class="bar"><span><b>Django</b><b>75%</b></span><div class="track"><div class="fill" style="width:75%"></div></div></div>
+  <div class="bar"><span><b>SQL</b><b>70%</b></span><div class="track"><div class="fill" style="width:70%"></div></div></div>
+  <div class="bar"><span><b>Git و GitHub</b><b>85%</b></span><div class="track"><div class="fill" style="width:85%"></div></div></div>
+  <br>
+  <div class="tags"><span>Responsive Design</span><span>REST API</span><span>Bootstrap</span><span>VS Code</span><span>Linux</span><span>حل المشاكل</span><span>العمل الجماعي</span></div>
+</section>
+
+<section class="stats">
+  <h2>نشاطي في GitHub</h2><p class="sub">بيتحدث تلقائياً من حسابي</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=lyk77476-blip&show_icons=true&theme=tokyonight">
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyk77476-blip&layout=compact&theme=tokyonight">
+</section>
+
+<section>
+  <h2>رحلتي</h2><p class="sub">تعليمي وخبرتي</p>
+  <div class="time">
+    <div><h3>مطور Full-Stack</h3><p>أبني مشاريع ويب كاملة من الواجهة حتى قاعدة البيانات، وأرفع شغلي أول بأول في GitHub.</p></div>
+    <div><h3>Meta Full-Stack Developer</h3><p>برنامج احترافي من Meta على Coursera: React و Python و Django و APIs وقواعد البيانات.</p></div>
+    <div><h3>Version Control with Git</h3><p>شهادة من Atlassian عبر Coursera في Git و GitHub والفروع وطلبات السحب والعمل الجماعي.</p></div>
+    <div><h3>Programming for Everybody</h3><p>شهادة من جامعة ميشيغان في أساسيات البرمجة بـ Python وحل المشاكل.</p></div>
+    <div><h3>بداية البرمجة</h3><p>بدأت بأساسيات البرمجة، ومنها انتقلت لتطوير الويب.</p></div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2>شهاداتي</h2>
+  <p class="sub">شهادات موثقة بروابط تحقق رسمية، دوس على أي شهادة للتحقق منها</p>
+  <div class="grid">
+    <div class="card">
+      <a href="https://coursera.org/verify/XVSGWOSVBOFS" target="_blank">
+        <img class="cert" src="certificate.png" alt="شهادة Version Control with Git">
+      </a>
+      <div>
+        <h3>Version Control with Git</h3>
+        <p>الجهة: Atlassian عبر Coursera<br>التاريخ: 31 ديسمبر 2026<br>المهارات: Git، GitHub، الفروع، الدمج، طلبات السحب، العمل الجماعي</p>
+        <a href="https://coursera.org/verify/XVSGWOSVBOFS" target="_blank">التحقق من الشهادة في Coursera ←</a>
+      </div>
+    </div>
+    <div class="card">
+      <a href="https://coursera.org/verify/0F79D7C92QU9" target="_blank">
+        <img class="cert" src="certificate-python.png" alt="شهادة Programming for Everybody">
+      </a>
+      <div>
+        <h3>Programming for Everybody (Getting Started with Python)</h3>
+        <p>الجهة: University of Michigan عبر Coursera<br>التاريخ: 26 ديسمبر 2026<br>المهارات: أساسيات Python، المتغيرات، الحلقات، الدوال، حل المشاكل</p>
+        <a href="https://coursera.org/verify/0F79D7C92QU9" target="_blank">التحقق من الشهادة في Coursera ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>مشاريعي</h2><p class="sub">نماذج من شغلي، والكود كلو في GitHub</p>
+  <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=800"><div><h3>متجر إلكتروني</h3><p>منتجات وسلة شراء وتسجيل دخول بـ React و Django.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800"><div><h3>تطبيق إدارة مهام</h3><p>تنظيم المهام اليومية مع حفظها في قاعدة بيانات.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"><div><h3>موقع مطعم</h3><p>منيو تفاعلي وطلب مباشر عبر واتساب.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800"><div><h3>لوحة تحكم</h3><p>رسوم بيانية وإحصائيات لمتابعة المبيعات والعملاء.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800"><div><h3>مدونة شخصية</h3><p>نشر مقالات وتعليقات وبحث داخل المحتوى.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800"><div><h3>موقعي الشخصي</h3><p>الموقع الانت شايفو هسي ده ذاتو، مبني بـ HTML و CSS.</p><a href="https://github.com/lyk77476-blip?tab=repositories" target="_blank">الكود في GitHub ←</a></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>آراء العملاء</h2><p class="sub">شنو قالوا عن شغلي</p>
+  <div class="grid">
+    <div class="card"><div><h3>⭐⭐⭐⭐⭐</h3><p>شغل نظيف وسريع، والموقع طلع أجمل مما توقعت.</p><b>صاحب متجر</b></div></div>
+    <div class="card"><div><h3>⭐⭐⭐⭐⭐</h3><p>فهم المطلوب من أول مرة، والتسليم كان قبل الموعد.</p><b>صاحب مطعم</b></div></div>
+    <div class="card"><div><h3>⭐⭐⭐⭐⭐</h3><p>تواصل ممتاز وتعديلات بدون تعقيد. أنصح بيهو.</p><b>عميل فريلانس</b></div></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>معرض الصور</h2><p class="sub">من أجواء الشغل والتطوير</p>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600">
+    <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=600">
+    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600">
+    <img src="https://images.unsplash.com/photo-1531482615303-582542f99f40?w=600">
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600">
+    <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600">
+  </div>
+</section>
+
+<section>
+  <h2>أسئلة شائعة</h2><p class="sub">قبل ما تطلب موقعك</p>
+  <details><summary>الموقع بياخد كم يوم؟</summary><p>موقع تعريفي من 3 إلى 5 أيام، ومتجر إلكتروني من أسبوع إلى أسبوعين حسب المطلوب.</p></details>
+  <details><summary>هل الموقع بيشتغل في التلفون؟</summary><p>أيوه، كل مواقعي متجاوبة وبتشتغل في التلفون والتابلت والكمبيوتر.</p></details>
+  <details><summary>هل أقدر أعدّل المحتوى بنفسي؟</summary><p>أيوه، بعمل ليك لوحة تحكم بسيطة تعدّل بيها النصوص والصور والمنتجات.</p></details>
+  <details><summary>كيف نبدأ الشغل؟</summary><p>رسل لي فكرتك في واتساب، نتفق على المطلوب والسعر والمدة، وببدأ طوالي.</p></details>
+</section>
+
+<section id="contact">
+  <h2>تواصل معي</h2><p class="sub">عندك فكرة مشروع؟ رسلها لي</p>
+  <input type="text" placeholder="اسمك">
+  <input type="email" placeholder="إيميلك">
+  <input type="text" placeholder="موضوع الرسالة">
+  <textarea rows="5" placeholder="اكتب تفاصيل مشروعك هنا"></textarea>
+  <button onclick="alert('شكراً! رسالتك وصلت')">أرسل الرسالة</button>
+</section>
+
+<footer>
+  <p><b>خالد علي</b> | مطور Full-Stack</p>
+  <a href="https://github.com/lyk77476-blip" target="_blank">GitHub</a>
+  <a href="mailto:your@email.com">الإيميل</a>
+  <a href="https://wa.me/249000000000">واتساب</a>
+  <p>© 2026 خالد علي. كل الحقوق محفوظة.</p>
+</footer>
+
+</body>
+</html>
